@@ -1,0 +1,4 @@
+signal,alloc_recall_pct,alloc_recall_sd,vru_confidence,vru_conf_delta,multigrain_vru_sharpness_delta,multigrain_bg_sharpness_delta
+importance,69.5,22.9,0.8665,-0.0010,217.68,21.00
+entropy,29.0,7.5,0.8636,-0.0038,132.48,34.02
+random,25.0,0.9,0.8561,-0.0113,157.90,43.23

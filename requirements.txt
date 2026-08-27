@@ -1,0 +1,24 @@
+# PA-D²iT — everything the notebooks import.
+# Colab already provides torch, numpy, scipy, matplotlib and Pillow; this file
+# is for running locally. A CUDA-capable GPU with ~16 GB is assumed.
+
+torch>=2.1
+torchvision>=0.16
+
+# latent diffusion: the frozen f=8 VAE, DDPM/DDIM schedulers, SD 1.5 for the
+# LoRA fine-tune in notebook 04
+diffusers>=0.27
+transformers>=4.40
+peft>=0.10                # LoRA adapters
+accelerate>=0.30
+safetensors>=0.4
+
+einops>=0.7               # patchify / unpatchify
+numpy>=1.24
+scipy>=1.11               # connected components, Spearman, sign tests
+matplotlib>=3.7
+Pillow>=10.0
+
+pytorch-fid>=0.3.0        # object-region and global FID (notebook 01)
+
+jupyterlab>=4.0           # only if you are not running in Colab

@@ -1,0 +1,6 @@
+signal,vru_error,bg_error,vru_recall_pct,seams,importance_wins_bg_pct,importance_wins_vru_pct
+importance,0.6306,0.6146,90,66,,
+entropy,0.6305,0.6174,41,220,87,44
+random,0.6324,0.6221,25,366,100,59
+block,0.6314,0.6152,79,43,65,54
+scatter,0.6333,0.6241,25,488,100,65

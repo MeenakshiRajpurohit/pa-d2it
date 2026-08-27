@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: >-
+  PA-D²iT: Perception-Aware Dynamic Diffusion Transformers for
+  Safety-Critical Scene Generation
+message: If you use this work, please cite it as below.
+type: software
+authors:
+  - family-names: Patel
+    given-names: Jainish
+  - family-names: Rajpurohit
+    given-names: Meenakshi
+abstract: >-
+  D²iT allocates a diffusion transformer's fine-grained generative capacity by
+  Shannon entropy, which is a texture detector. PA-D²iT replaces that signal
+  with an importance field derived from the scene layout, leaving every
+  downstream block unchanged, and evaluates at matched compute whether
+  safety-critical objects are reconstructed better.
+keywords:
+  - diffusion models
+  - diffusion transformer
+  - adaptive computation
+  - autonomous driving
+  - scene generation
+  - Cityscapes
+license: MIT
+repository-code: https://github.com/YOUR-USERNAME/pa-d2it
+date-released: 2026-08-27

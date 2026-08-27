@@ -1,0 +1,382 @@
+[
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 6,
+    "path": "results/figures/phase1/gate1-layout-to-grain-map.png",
+    "px": [
+      663,
+      1066
+    ],
+    "kb": 91
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 7,
+    "path": "results/figures/phase1/gate1-revalidated-blur-fix.jpg",
+    "px": [
+      674,
+      1066
+    ],
+    "kb": 98
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 9,
+    "path": "results/figures/phase1/layout-cache-batcher.png",
+    "px": [
+      496,
+      550
+    ],
+    "kb": 306
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 10,
+    "path": "results/figures/phase1/frozen-vae-reconstruction-floor.jpg",
+    "px": [
+      1289,
+      569
+    ],
+    "kb": 107
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 11,
+    "path": "results/figures/phase1/dynamic-patchify-router.png",
+    "px": [
+      592,
+      569
+    ],
+    "kb": 220
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 12,
+    "path": "results/figures/phase1/entropy-grain-vs-importance-disagreement.jpg",
+    "px": [
+      1167,
+      809
+    ],
+    "kb": 134
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 13,
+    "path": "results/figures/phase1/coverage-fraction-metric.png",
+    "px": [
+      1289,
+      380
+    ],
+    "kb": 30
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 16,
+    "path": "results/figures/phase1/ddpm-schedule-weighted-loss.jpg",
+    "px": [
+      1387,
+      622
+    ],
+    "kb": 145
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 17,
+    "path": "results/figures/phase1/training-curves.png",
+    "px": [
+      1389,
+      330
+    ],
+    "kb": 52
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 18,
+    "path": "results/figures/phase1/training-curves-resumed.png",
+    "px": [
+      1389,
+      330
+    ],
+    "kb": 52
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 19,
+    "path": "results/figures/phase1/h1-pilot-overfitting-probe.png",
+    "px": [
+      1590,
+      340
+    ],
+    "kb": 66
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 20,
+    "path": "results/figures/phase1/h1-pilot-corrected-reading.png",
+    "px": [
+      1590,
+      330
+    ],
+    "kb": 68
+  },
+  {
+    "notebook": "01_phase1_pilot.ipynb",
+    "cell": 21,
+    "path": "results/figures/phase1/ddim-samples-cfg-layout-control.jpg",
+    "px": [
+      1489,
+      1138
+    ],
+    "kb": 367
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 2,
+    "path": "results/figures/phase2/exact-box-eval-masks.jpg",
+    "px": [
+      507,
+      829
+    ],
+    "kb": 118
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 3,
+    "path": "results/figures/phase2/coverage-weighted-region-metric.png",
+    "px": [
+      1489,
+      370
+    ],
+    "kb": 97
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 6,
+    "path": "results/figures/phase2/ddpm-schedule-low-t-eval.png",
+    "px": [
+      1261,
+      354
+    ],
+    "kb": 35
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 7,
+    "path": "results/figures/phase2/gpu-memory-forensics.png",
+    "px": [
+      1490,
+      350
+    ],
+    "kb": 219
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 8,
+    "path": "results/figures/phase2/v1-pilot-rescored.png",
+    "px": [
+      1589,
+      359
+    ],
+    "kb": 44
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 9,
+    "path": "results/figures/phase2/training-loop-paired-rng.png",
+    "px": [
+      1389,
+      320
+    ],
+    "kb": 52
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 12,
+    "path": "results/figures/phase2/phase1-statistics.png",
+    "px": [
+      1588,
+      729
+    ],
+    "kb": 99
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 15,
+    "path": "results/figures/phase2/phase2-derived-caches.png",
+    "px": [
+      1489,
+      349
+    ],
+    "kb": 177
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 19,
+    "path": "results/figures/phase2/fragmentation-test.png",
+    "px": [
+      1586,
+      750
+    ],
+    "kb": 99
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 20,
+    "path": "results/figures/phase2/fragmentation-dose-response.png",
+    "px": [
+      1590,
+      390
+    ],
+    "kb": 46
+  },
+  {
+    "notebook": "02_phase2_main_results.ipynb",
+    "cell": 21,
+    "path": "results/figures/phase2/consolidated-results.png",
+    "px": [
+      1589,
+      809
+    ],
+    "kb": 98
+  },
+  {
+    "notebook": "03_phase3_diffusion_finetune.ipynb",
+    "cell": 9,
+    "path": "results/figures/phase3/allocation-on-generated-image.jpg",
+    "px": [
+      1466,
+      906
+    ],
+    "kb": 474
+  },
+  {
+    "notebook": "03_phase3_diffusion_finetune.ipynb",
+    "cell": 12,
+    "path": "results/figures/phase3/multigrain-output-zoom.jpg",
+    "px": [
+      888,
+      1322
+    ],
+    "kb": 348
+  },
+  {
+    "notebook": "03_phase3_diffusion_finetune.ipynb",
+    "cell": 13,
+    "path": "results/figures/phase3/report-plates.jpg",
+    "px": [
+      1026,
+      778
+    ],
+    "kb": 270
+  },
+  {
+    "notebook": "03_phase3_diffusion_finetune.ipynb",
+    "cell": 13,
+    "path": "results/figures/phase3/report-plates-2.jpg",
+    "px": [
+      1062,
+      1454
+    ],
+    "kb": 567
+  },
+  {
+    "notebook": "03_phase3_diffusion_finetune.ipynb",
+    "cell": 13,
+    "path": "results/figures/phase3/report-plates-3.jpg",
+    "px": [
+      636,
+      1678
+    ],
+    "kb": 341
+  },
+  {
+    "notebook": "03_phase3_diffusion_finetune.ipynb",
+    "cell": 13,
+    "path": "results/figures/phase3/report-plates-4.png",
+    "px": [
+      1050,
+      630
+    ],
+    "kb": 44
+  },
+  {
+    "notebook": "03_phase3_diffusion_finetune.ipynb",
+    "cell": 15,
+    "path": "results/figures/phase3/where-signals-disagree.jpg",
+    "px": [
+      1460,
+      806
+    ],
+    "kb": 396
+  },
+  {
+    "notebook": "04_lora_sd15_layout_pipeline.ipynb",
+    "cell": 8,
+    "path": "results/figures/lora/three-arm-results.png",
+    "px": [
+      1820,
+      504
+    ],
+    "kb": 120
+  },
+  {
+    "notebook": "04_lora_sd15_layout_pipeline.ipynb",
+    "cell": 11,
+    "path": "results/figures/lora/allocation-as-classification.png",
+    "px": [
+      1820,
+      532
+    ],
+    "kb": 103
+  },
+  {
+    "notebook": "04_lora_sd15_layout_pipeline.ipynb",
+    "cell": 11,
+    "path": "results/figures/lora/allocation-as-classification-2.jpg",
+    "px": [
+      2526,
+      646
+    ],
+    "kb": 416
+  },
+  {
+    "notebook": "04_lora_sd15_layout_pipeline.ipynb",
+    "cell": 14,
+    "path": "results/figures/lora/lora-sd15-generations.jpg",
+    "px": [
+      2662,
+      352
+    ],
+    "kb": 204
+  },
+  {
+    "notebook": "04_lora_sd15_layout_pipeline.ipynb",
+    "cell": 15,
+    "path": "results/figures/lora/lora-sd15-gallery.jpg",
+    "px": [
+      2668,
+      354
+    ],
+    "kb": 218
+  },
+  {
+    "notebook": "04_lora_sd15_layout_pipeline.ipynb",
+    "cell": 16,
+    "path": "results/figures/lora/lora-sd15-gallery-extended.jpg",
+    "px": [
+      2668,
+      354
+    ],
+    "kb": 223
+  },
+  {
+    "notebook": "04_lora_sd15_layout_pipeline.ipynb",
+    "cell": 18,
+    "path": "results/figures/lora/lora-extended-training-layout-control.jpg",
+    "px": [
+      2672,
+      356
+    ],
+    "kb": 233
+  }
+]
