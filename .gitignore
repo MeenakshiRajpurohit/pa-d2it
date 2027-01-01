@@ -1,0 +1,9 @@
+# data, models and run output stay off this public repository
+__pycache__/
+*.pt
+*.npy
+*.npz
+*.log
+*.safetensors
+sota_out/
+results_to_share.zip

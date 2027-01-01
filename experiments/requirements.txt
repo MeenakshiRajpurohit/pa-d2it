@@ -1,0 +1,9 @@
+torch
+torchvision
+diffusers<0.40
+transformers
+accelerate
+peft
+scipy
+matplotlib
+pillow

@@ -223,12 +223,20 @@ upscale; baseline VRU 258.50, bg 171.01)
 
 importance − entropy on VRU regions: **+85.20**, with 9/16 scenes favouring
 importance. The background column is the guardrail and importance is the
-gentlest on it — the sharpening is concentrated where it was aimed rather than
-smeared across the frame.
+gentlest on it.
 
-The 9/16 split is worth naming plainly: the aggregate effect is large but the
-per-scene consistency is weak, so this is directional evidence at N = 16, not a
-settled result.
+**Correction: the VRU sharpness lead did not replicate.** A second run of the
+same experiment, also with 16 scenes, gave:
+
+| signal | VRU Δ | background Δ (guardrail) |
+|---|---|---|
+| importance | +124.5 | **+11.6** |
+| random | +108.4 | +26.8 |
+| entropy | +124.8 | +25.8 |
+
+Importance and entropy tied on VRU regions, and importance was ahead in only
+6/16 scenes. Do not claim a VRU sharpness advantage. The smaller background
+change held in both runs.
 
 ### A measurement bug we found and fixed
 
@@ -255,8 +263,8 @@ both the null control that caught it and the fix.
 - Background reconstruction improves on 86.6% of images.
 - Training is 4× more reproducible across seeds.
 - Under regional CFG on generated scenes, allocation recall carries through
-  (69.5% vs 29.0%) and multi-grain output is sharper on VRU regions while being
-  gentler on the background guardrail.
+  (69.5% vs 29.0%), and importance changes the background least in both
+  sharpness runs.
 
 **Not supported:**
 
@@ -264,6 +272,8 @@ both the null control that caught it and the fix.
   below the noise floor, signs flipping across seeds.
 - Any claim that mixed-grain allocation beats uniform coarse. It does not, for
   any signal, at 75% more compute.
+- Sharper VRU regions than entropy. The lead in the first run (+217.68 vs
+  +132.48) became a tie in the second (+124.5 vs +124.8).
 
 **Untested, and it is the load-bearing one:**
 
